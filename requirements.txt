@@ -1,0 +1,7 @@
+fastapi[all]
+uvicorn
+transformers
+torch
+pydantic
+requests
+sentencepiece
