@@ -19,11 +19,28 @@ Bài tập này triển khai mô hình học ngôn ngữ:
 
 ## 4. Hướng dẫn cài đặt và chạy chương trình
 
-### 4.1. Cài đặt các thư viện cần thiết
-Nên sử dụng môi trường ảo phân lập (ví dụ: `venv` hoặc `conda`). Tại thư mục chứa dự án, tiến hành cài đặt các gói bằng lệnh:
-```bash
-pip install -r requirements.txt
-```
+### 4.1. Khởi tạo môi trường ảo và cài đặt thư viện
+Để tránh xung đột hệ thống và giảm tải thư viện cho máy tính gốc, dự án nên được chạy hoàn toàn trong vùng môi trường ảo (virtual environment).
+Tại thư mục chứa dự án, mở Terminal (hoặc PowerShell) và lần lượt tiến hành:
+
+1. **Tạo môi trường ảo `venv`:**
+   ```bash
+   python -m venv venv
+   ```
+2. **Kích hoạt môi trường `venv`:**
+   - Trên **Windows**:
+     ```bash
+     .\venv\Scripts\activate
+     ```
+   - Trên **macOS / Linux**:
+     ```bash
+     source venv/bin/activate
+     ```
+3. **Cài đặt các gói phụ thuộc:**
+   Sau khi kích hoạt (hiện chữ `(venv)` ở đầu dòng lệnh), hãy cài đặt thư viện:
+   ```bash
+   pip install -r requirements.txt
+   ```
 
 ### 4.2. Chạy ứng dụng FastAPI Server
 Sau khi cài đặt xong thư viện, khởi động máy chủ Web qua lệnh `uvicorn`:
