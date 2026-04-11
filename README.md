@@ -1,7 +1,3 @@
-
-
-https://github.com/user-attachments/assets/8640f170-7ffd-4a0a-bc3b-256915b703bb
-
 # FastAPI Hugging Face Model Web API 
 
 ## 1. Thông tin sinh viên
@@ -121,7 +117,4 @@ python test_api.py
 ## 6. Video Demo
 
 https://github.com/user-attachments/assets/185c67f4-0462-44c4-a870-a15eeccf15c2
-
-
-
 
